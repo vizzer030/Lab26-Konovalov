@@ -25,3 +25,6 @@
 data/scores.txt — входные результаты;
 data/report.txt — последний отчёт;
 data/history.txt — история запусков. Запускать dotnet run из папки проекта.
+
+![Uploading result-Konovalov.png…]()
+
